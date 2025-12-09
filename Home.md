@@ -141,7 +141,7 @@ Cette visualisation utilise un graphe de force tridimensionnel pour cartographie
 
 - **Rôles et Responsabilités** :
   
-  - Gestion des Données et API (Preprocessing) : Youssef ABIDA, Nathan CORROLLER
+  - Gestion des Données et API (Preprocessing) : Youssef ABIDA, Nathan CORROLLER, Arthur YVARS
   
   - Développement Front-end et D3.js : Nathan CORROLLER, Arthur YVARS, Youssef ABIDA
  
