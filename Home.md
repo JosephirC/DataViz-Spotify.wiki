@@ -154,11 +154,17 @@ Cette visualisation utilise un graphe de force tridimensionnel pour cartographie
   - **7 décembre** : Revue des esquisses initiales et discussion sur les choix de visualisations.
 
   - **12 décembre** : Point pour discuter le pré-traitement des données et la fusion des différentes sources pour créer notre dataset final. 
-## Scan des esquisses finales 
+
+## Scan des esquisses finales
 
 #### Comparaison entre pays :
-![1](/pics/1.png)
+
+![Esquisse carte choroplèthe et évolution temporelle des Top 50](https://raw.githubusercontent.com/JosephirC/DataViz-Spotify/main/pics/1.png)
+
 #### Comparaison des métriques retenues :
-![2](/pics/2.png)
+
+![Esquisse des graphiques d'évolution des métriques audio (Danceability, BPM)](https://raw.githubusercontent.com/JosephirC/DataViz-Spotify/main/pics/2.png)
+
 #### Comparaison des genres les plus écoutés selon les années :
-![3](/pics/3.png)
+
+![Esquisse pour l'analyse par genre / clustering](https://raw.githubusercontent.com/JosephirC/DataViz-Spotify/main/pics/3.png)
